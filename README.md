@@ -6,17 +6,17 @@
 
 ## English
 
-A loadout editor for **Bodycam**: change weapons, skins, attachments, operators and knives right in the `Loadout.sav` save file. For game version **0.9.1**.
+A loadout editor for **Bodycam**: change weapons, skins, attachments, operators and knives right in the `Loadout.sav` save file. For game version **0.9.3**.
 
 ### Download
 
-Download `BodycamLoadoutEditor_v6.2.zip` from **[Releases](../../releases/latest)**, unpack it and run `BodycamLoadoutEditorV6.exe`. No installation needed.
+Download `BodycamLoadoutEditor_v6.3.zip` from **[Releases](../../releases/latest)**, unpack it and run `BodycamLoadoutEditorV6.exe`. No installation needed.
 
-**VirusTotal check of the zip:** [0 / 61 detections](https://www.virustotal.com/gui/file/6cfd312b88184325b7283cd2d5f51425e7b68daa6ae1e39061f86c0f58c487f0) (v6.2, SHA256 `6cfd312b…c487f0`)
+**SHA256 of the zip (v6.3):** `17c65cf33bcb21fd84b26d1816039d88960d2563b1395e6192df39f4c65974d6`
 
 ### Features
 
-- **3258 items** with icons: 141 weapons, 237 skins, 2770 attachments, 110 operators. English and Russian interface.
+- **3258 items** with icons: 141 weapons, 237 skins, 2770 attachments, 110 operators. English and Russian interface, picked from the system language on first start.
 - **Slots as in the game.** Each weapon has its own slots; empty slots can be filled.
 - **Full skin in one click**: the receiver and every part of a shop skin set.
 - **"To all loadouts"**: copy an operator or a knife from one loadout to all the others.
@@ -38,7 +38,7 @@ The ⟲ button resets a field to its original value; "RELOAD" discards all unsav
 - The editor only changes the save file on your PC and never touches the game process.
 - If something goes wrong: delete `Loadout.sav` and rename `Loadout.sav.bak` to `Loadout.sav` by removing `.bak` from the name. Both files are in `%LOCALAPPDATA%\Bodycam\Saved\SaveGames`.
 - A game update may change the save format — wait for a new editor version.
-- Some antivirus engines may flag the exe: this happens with unsigned programs built with PyInstaller. See the VirusTotal report above.
+- Some antivirus engines may flag the exe: this happens with unsigned programs built with PyInstaller.
 - Use at your own risk. This is an unofficial project, not affiliated with the Bodycam developers.
 
 Video about the editor: https://youtu.be/GGpe8O6waDg
@@ -47,17 +47,17 @@ Video about the editor: https://youtu.be/GGpe8O6waDg
 
 ## Русский
 
-Редактор лодаутов для игры **Bodycam**: оружие, скины, модули, операторы и ножи прямо в файле сохранения `Loadout.sav`. Для версии игры **0.9.1**.
+Редактор лодаутов для игры **Bodycam**: оружие, скины, модули, операторы и ножи прямо в файле сохранения `Loadout.sav`. Для версии игры **0.9.3**.
 
 ### Скачать
 
-Скачайте `BodycamLoadoutEditor_v6.2.zip` во вкладке **[Releases](../../releases/latest)**, распакуйте и запустите `BodycamLoadoutEditorV6.exe`. Установка не нужна.
+Скачайте `BodycamLoadoutEditor_v6.3.zip` во вкладке **[Releases](../../releases/latest)**, распакуйте и запустите `BodycamLoadoutEditorV6.exe`. Установка не нужна.
 
-**Проверка zip на VirusTotal:** [0 из 61 срабатываний](https://www.virustotal.com/gui/file/6cfd312b88184325b7283cd2d5f51425e7b68daa6ae1e39061f86c0f58c487f0) (v6.2, SHA256 `6cfd312b…c487f0`)
+**SHA256 zip (v6.3):** `17c65cf33bcb21fd84b26d1816039d88960d2563b1395e6192df39f4c65974d6`
 
 ### Что умеет
 
-- **3258 предметов** с иконками: 141 оружие, 237 скинов, 2770 модулей, 110 операторов. Интерфейс на русском и английском.
+- **3258 предметов** с иконками: 141 оружие, 237 скинов, 2770 модулей, 110 операторов. Интерфейс на русском и английском, при первом запуске — по языку системы.
 - **Слоты как в игре.** У каждого оружия свои слоты; пустые слоты можно заполнить.
 - **Полный скин одним нажатием**: ресивер и все детали набора из магазина.
 - **«На все лодауты»**: оператор или нож из одного лодаута ставится во все остальные.
@@ -79,7 +79,7 @@ Video about the editor: https://youtu.be/GGpe8O6waDg
 - Редактор меняет только файл сохранения на вашем компьютере и не трогает процесс игры.
 - Если что-то пошло не так: удалите `Loadout.sav` и переименуйте `Loadout.sav.bak` в `Loadout.sav`, убрав `.bak` из имени. Оба файла лежат в `%LOCALAPPDATA%\Bodycam\Saved\SaveGames`.
 - После обновления игры формат сейва может измениться — дождитесь новой версии редактора.
-- Некоторые антивирусы могут ругаться на exe: так бывает с неподписанными программами, собранными PyInstaller. Смотрите отчёт VirusTotal выше.
+- Некоторые антивирусы могут ругаться на exe: так бывает с неподписанными программами, собранными PyInstaller.
 - Пользуетесь на свой страх и риск. Проект неофициальный и не связан с разработчиками Bodycam.
 
 Видео про редактор: https://youtu.be/GGpe8O6waDg
