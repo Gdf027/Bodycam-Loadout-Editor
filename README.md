@@ -49,7 +49,7 @@ The ⟲ button resets a field to its original value; "RELOAD" discards all unsav
 
 Редактор лодаутов для игры **Bodycam**: оружие, скины, модули, операторы и ножи прямо в файле сохранения `Loadout.sav`. Для версии игры **0.9.3**.
 
-![Bodycam Loadout Editor: открыт лодаут 1](docs/screenshot_ru.png)
+![Bodycam Loadout Editor: открыт лодаут 1](docs/screenshot_en.png)
 
 ### Скачать
 
