@@ -41,8 +41,6 @@ The ⟲ button resets a field to its original value; "RELOAD" discards all unsav
 - Some antivirus engines may flag the exe: this happens with unsigned programs built with PyInstaller. See the VirusTotal report above.
 - Use at your own risk. This is an unofficial project, not affiliated with the Bodycam developers.
 
-Video about the editor: https://youtu.be/GGpe8O6waDg
-
 ---
 
 ## Русский
@@ -81,5 +79,3 @@ Video about the editor: https://youtu.be/GGpe8O6waDg
 - После обновления игры формат сейва может измениться — дождитесь новой версии редактора.
 - Некоторые антивирусы могут ругаться на exe: так бывает с неподписанными программами, собранными PyInstaller. Смотрите отчёт VirusTotal выше.
 - Пользуетесь на свой страх и риск. Проект неофициальный и не связан с разработчиками Bodycam.
-
-Видео про редактор: https://youtu.be/GGpe8O6waDg
