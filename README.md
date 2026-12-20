@@ -8,6 +8,8 @@
 
 A loadout editor for **Bodycam**: change weapons, skins, attachments, operators and knives right in the `Loadout.sav` save file. For game version **0.9.3**.
 
+![Bodycam Loadout Editor: loadout 1 open](docs/screenshot_en.png)
+
 ### Download
 
 Download `BodycamLoadoutEditor_v6.3.zip` from **[Releases](../../releases/latest)**, unpack it and run `BodycamLoadoutEditorV6.exe`. No installation needed.
@@ -46,6 +48,8 @@ The ⟲ button resets a field to its original value; "RELOAD" discards all unsav
 ## Русский
 
 Редактор лодаутов для игры **Bodycam**: оружие, скины, модули, операторы и ножи прямо в файле сохранения `Loadout.sav`. Для версии игры **0.9.3**.
+
+![Bodycam Loadout Editor: открыт лодаут 1](docs/screenshot_ru.png)
 
 ### Скачать
 
