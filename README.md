@@ -14,7 +14,7 @@ A loadout editor for **Bodycam**: change weapons, skins, attachments, operators 
 
 Download `BodycamLoadoutEditor_v6.4.zip` from **[Releases](../../releases/latest)**, unpack it and run `BodycamLoadoutEditorV6.exe`. No installation needed.
 
-**SHA256 of the zip (v6.4):** `700816e4d87561e882601a2a59b5e43d46d80d0362754c0e6c01278221d05dfa`
+**VirusTotal check of the zip:** [0 / 64 detections](https://www.virustotal.com/gui/file/700816e4d87561e882601a2a59b5e43d46d80d0362754c0e6c01278221d05dfa) (v6.4, SHA256 `700816e4…5dfa`)
 
 ### Features
 
@@ -41,7 +41,7 @@ The ⟲ button resets a field to its original value; "RELOAD" discards all unsav
 - The editor only changes the save file on your PC and never touches the game process.
 - If something goes wrong: delete `Loadout.sav` and rename `Loadout.sav.bak` to `Loadout.sav` by removing `.bak` from the name. Both files are in `%LOCALAPPDATA%\Bodycam\Saved\SaveGames`.
 - A game update may change the save format — the editor will offer the new version itself.
-- Some antivirus engines may flag the exe: this happens with unsigned programs built with PyInstaller.
+- Some antivirus engines may flag the exe: this happens with unsigned programs built with PyInstaller. See the VirusTotal report above.
 - Use at your own risk. This is an unofficial project, not affiliated with the Bodycam developers.
 
 ---
@@ -56,7 +56,7 @@ The ⟲ button resets a field to its original value; "RELOAD" discards all unsav
 
 Скачайте `BodycamLoadoutEditor_v6.4.zip` во вкладке **[Releases](../../releases/latest)**, распакуйте и запустите `BodycamLoadoutEditorV6.exe`. Установка не нужна.
 
-**SHA256 zip (v6.4):** `700816e4d87561e882601a2a59b5e43d46d80d0362754c0e6c01278221d05dfa`
+**Проверка zip на VirusTotal:** [0 из 64 срабатываний](https://www.virustotal.com/gui/file/700816e4d87561e882601a2a59b5e43d46d80d0362754c0e6c01278221d05dfa) (v6.4, SHA256 `700816e4…5dfa`)
 
 ### Что умеет
 
@@ -83,5 +83,5 @@ The ⟲ button resets a field to its original value; "RELOAD" discards all unsav
 - Редактор меняет только файл сохранения на вашем компьютере и не трогает процесс игры.
 - Если что-то пошло не так: удалите `Loadout.sav` и переименуйте `Loadout.sav.bak` в `Loadout.sav`, убрав `.bak` из имени. Оба файла лежат в `%LOCALAPPDATA%\Bodycam\Saved\SaveGames`.
 - После обновления игры формат сейва может измениться — редактор сам предложит новую версию.
-- Некоторые антивирусы могут ругаться на exe: так бывает с неподписанными программами, собранными PyInstaller.
+- Некоторые антивирусы могут ругаться на exe: так бывает с неподписанными программами, собранными PyInstaller. Смотрите отчёт VirusTotal выше.
 - Пользуетесь на свой страх и риск. Проект неофициальный и не связан с разработчиками Bodycam.
