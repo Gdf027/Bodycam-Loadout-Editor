@@ -12,9 +12,9 @@ A loadout editor for **Bodycam**: change weapons, skins, attachments, operators 
 
 ### Download
 
-Download `BodycamLoadoutEditor_v6.3.zip` from **[Releases](../../releases/latest)**, unpack it and run `BodycamLoadoutEditorV6.exe`. No installation needed.
+Download `BodycamLoadoutEditor_v6.4.zip` from **[Releases](../../releases/latest)**, unpack it and run `BodycamLoadoutEditorV6.exe`. No installation needed.
 
-**VirusTotal check of the zip:** [0 / 65 detections](https://www.virustotal.com/gui/file/17c65cf33bcb21fd84b26d1816039d88960d2563b1395e6192df39f4c65974d6) (v6.3, SHA256 `17c65cf3…5974d6`)
+**SHA256 of the zip (v6.4):** `700816e4d87561e882601a2a59b5e43d46d80d0362754c0e6c01278221d05dfa`
 
 ### Features
 
@@ -22,9 +22,10 @@ Download `BodycamLoadoutEditor_v6.3.zip` from **[Releases](../../releases/latest
 - **Slots as in the game.** Each weapon has its own slots; empty slots can be filled.
 - **Full skin in one click**: the receiver and every part of a shop skin set.
 - **"To all loadouts"**: copy an operator or a knife from one loadout to all the others.
-- **Stats** for weapons and attachments.
+- **Stats** for weapons and attachments; in the picker sort weapons by damage / DPS / fire rate and attachments by a chosen stat.
+- **Auto-update**: the editor offers new versions itself (**↻** checks manually).
 - **Loadouts**: same order as in the game, copy and delete (up to 7).
-- **Safe saving**: a `Loadout.sav.bak` copy is made before writing, and the file is checked byte for byte.
+- **Safe saving**: a `Loadout.sav.bak` copy is made before writing, the file is checked byte for byte, and the editor warns you if the game is running or you close it with unsaved changes.
 
 ### How to use
 
@@ -39,8 +40,8 @@ The ⟲ button resets a field to its original value; "RELOAD" discards all unsav
 
 - The editor only changes the save file on your PC and never touches the game process.
 - If something goes wrong: delete `Loadout.sav` and rename `Loadout.sav.bak` to `Loadout.sav` by removing `.bak` from the name. Both files are in `%LOCALAPPDATA%\Bodycam\Saved\SaveGames`.
-- A game update may change the save format — wait for a new editor version.
-- Some antivirus engines may flag the exe: this happens with unsigned programs built with PyInstaller. See the VirusTotal report above.
+- A game update may change the save format — the editor will offer the new version itself.
+- Some antivirus engines may flag the exe: this happens with unsigned programs built with PyInstaller.
 - Use at your own risk. This is an unofficial project, not affiliated with the Bodycam developers.
 
 ---
@@ -53,9 +54,9 @@ The ⟲ button resets a field to its original value; "RELOAD" discards all unsav
 
 ### Скачать
 
-Скачайте `BodycamLoadoutEditor_v6.3.zip` во вкладке **[Releases](../../releases/latest)**, распакуйте и запустите `BodycamLoadoutEditorV6.exe`. Установка не нужна.
+Скачайте `BodycamLoadoutEditor_v6.4.zip` во вкладке **[Releases](../../releases/latest)**, распакуйте и запустите `BodycamLoadoutEditorV6.exe`. Установка не нужна.
 
-**Проверка zip на VirusTotal:** [0 из 65 срабатываний](https://www.virustotal.com/gui/file/17c65cf33bcb21fd84b26d1816039d88960d2563b1395e6192df39f4c65974d6) (v6.3, SHA256 `17c65cf3…5974d6`)
+**SHA256 zip (v6.4):** `700816e4d87561e882601a2a59b5e43d46d80d0362754c0e6c01278221d05dfa`
 
 ### Что умеет
 
@@ -63,9 +64,10 @@ The ⟲ button resets a field to its original value; "RELOAD" discards all unsav
 - **Слоты как в игре.** У каждого оружия свои слоты; пустые слоты можно заполнить.
 - **Полный скин одним нажатием**: ресивер и все детали набора из магазина.
 - **«На все лодауты»**: оператор или нож из одного лодаута ставится во все остальные.
-- **Характеристики** оружия и деталей.
+- **Характеристики** оружия и деталей; в окне выбора — сортировка оружия по урону / урону в секунду / темпу и деталей по выбранной характеристике.
+- **Автообновление**: редактор сам предлагает новые версии (**↻** — проверить вручную).
 - **Лодауты**: порядок как в игре, копия и удаление (до 7 штук).
-- **Безопасное сохранение**: перед записью рядом создаётся копия `Loadout.sav.bak`, файл проверяется байт в байт.
+- **Безопасное сохранение**: перед записью рядом создаётся копия `Loadout.sav.bak`, файл проверяется байт в байт, а редактор предупредит, если игра запущена или если закрыть его с несохранёнными правками.
 
 ### Как пользоваться
 
@@ -80,6 +82,6 @@ The ⟲ button resets a field to its original value; "RELOAD" discards all unsav
 
 - Редактор меняет только файл сохранения на вашем компьютере и не трогает процесс игры.
 - Если что-то пошло не так: удалите `Loadout.sav` и переименуйте `Loadout.sav.bak` в `Loadout.sav`, убрав `.bak` из имени. Оба файла лежат в `%LOCALAPPDATA%\Bodycam\Saved\SaveGames`.
-- После обновления игры формат сейва может измениться — дождитесь новой версии редактора.
-- Некоторые антивирусы могут ругаться на exe: так бывает с неподписанными программами, собранными PyInstaller. Смотрите отчёт VirusTotal выше.
+- После обновления игры формат сейва может измениться — редактор сам предложит новую версию.
+- Некоторые антивирусы могут ругаться на exe: так бывает с неподписанными программами, собранными PyInstaller.
 - Пользуетесь на свой страх и риск. Проект неофициальный и не связан с разработчиками Bodycam.
