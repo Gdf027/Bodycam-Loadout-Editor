@@ -12,13 +12,13 @@ A loadout editor for **Bodycam**: change weapons, skins, attachments, operators 
 
 ### Download
 
-Download `BodycamLoadoutEditor_v6.4.zip` from **[Releases](../../releases/latest)**, unpack it and run `BodycamLoadoutEditorV6.exe`. No installation needed.
+Download `BodycamLoadoutEditor_v6.5.zip` from **[Releases](../../releases/latest)**, unpack it and run `BodycamLoadoutEditorV6.exe`. No installation needed.
 
-**VirusTotal check of the zip:** [0 / 64 detections](https://www.virustotal.com/gui/file/700816e4d87561e882601a2a59b5e43d46d80d0362754c0e6c01278221d05dfa) (v6.4, SHA256 `700816e4…5dfa`)
+**VirusTotal check of the zip:** [0 / 63 detections](https://www.virustotal.com/gui/file/c6221e1f97c3080b89bb704e871d9240acc11b08756c3e1e7768170fdbbb74b3) (v6.5, SHA256 `c6221e1f…74b3`)
 
 ### Features
 
-- **3258 items** with icons: 141 weapons, 237 skins, 2770 attachments, 110 operators. English and Russian interface, picked from the system language on first start.
+- **2296 items**: 87 weapons, 236 skins, 1864 attachments, 109 operators. English and Russian interface, picked from the system language on first start.
 - **Slots as in the game.** Each weapon has its own slots; empty slots can be filled.
 - **Full skin in one click**: the receiver and every part of a shop skin set.
 - **"To all loadouts"**: copy an operator or a knife from one loadout to all the others.
@@ -54,13 +54,13 @@ The ⟲ button resets a field to its original value; "RELOAD" discards all unsav
 
 ### Скачать
 
-Скачайте `BodycamLoadoutEditor_v6.4.zip` во вкладке **[Releases](../../releases/latest)**, распакуйте и запустите `BodycamLoadoutEditorV6.exe`. Установка не нужна.
+Скачайте `BodycamLoadoutEditor_v6.5.zip` во вкладке **[Releases](../../releases/latest)**, распакуйте и запустите `BodycamLoadoutEditorV6.exe`. Установка не нужна.
 
-**Проверка zip на VirusTotal:** [0 из 64 срабатываний](https://www.virustotal.com/gui/file/700816e4d87561e882601a2a59b5e43d46d80d0362754c0e6c01278221d05dfa) (v6.4, SHA256 `700816e4…5dfa`)
+**Проверка zip на VirusTotal:** [0 из 63 срабатываний](https://www.virustotal.com/gui/file/c6221e1f97c3080b89bb704e871d9240acc11b08756c3e1e7768170fdbbb74b3) (v6.5, SHA256 `c6221e1f…74b3`)
 
 ### Что умеет
 
-- **3258 предметов** с иконками: 141 оружие, 237 скинов, 2770 модулей, 110 операторов. Интерфейс на русском и английском, при первом запуске — по языку системы.
+- **2296 предметов**: 87 единиц оружия, 236 скинов, 1864 модуля, 109 операторов. Интерфейс на русском и английском, при первом запуске — по языку системы.
 - **Слоты как в игре.** У каждого оружия свои слоты; пустые слоты можно заполнить.
 - **Полный скин одним нажатием**: ресивер и все детали набора из магазина.
 - **«На все лодауты»**: оператор или нож из одного лодаута ставится во все остальные.
